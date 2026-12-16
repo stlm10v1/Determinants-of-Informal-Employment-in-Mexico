@@ -59,7 +59,3 @@ Over half of Mexico's workforce operates without social security, pensions, or w
 ## Tech Stack
 * **Python:** `pandas`, `numpy`, `statsmodels`, `scikit-learn`, `scipy`, `matplotlib`, `seaborn`
 
-## Repository Contents
-* `Project_2.ipynb` — End-to-end EDA, MLE Logit/Probit estimation, marginal effects, ROC evaluation, and robustness checks.
-* `Project2_Logit_Probit.pdf` — Executive presentation deck with full tables and policy takeaways.
-```[cite: 5, 7, 8, 11, 12, 13, 14, 15, 16, 17]
